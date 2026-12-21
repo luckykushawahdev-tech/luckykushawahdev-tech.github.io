@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucky Kushwah, Full-Stack Flutter and Web Developer</title>
+  <meta name="description" content="Full-Stack Flutter and Web Developer shipping live Google Play apps on Firebase and fast, SEO-ready web platforms from Indore, India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" role="banner">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Lucky Kushwah home">Lucky Kushwah</a>
+
+      <div class="nav__search">
+        <label class="visually-hidden" for="jump-input">Jump to project or skill</label>
+        <input id="jump-input" class="nav__input" type="search" placeholder="Jump to project or skill" autocomplete="off" aria-expanded="false" aria-controls="jump-menu">
+        <kbd class="nav__kbd" aria-hidden="true">Ctrl K</kbd>
+        <div id="jump-menu" class="jump-menu" role="listbox" hidden></div>
+      </div>
+
+      <div class="nav__actions">
+        <a class="nav__link" href="#cases">Work</a>
+        <a class="nav__link" href="#capabilities">Stack</a>
+        <a class="key key--nav" href="#contact">Email me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <canvas id="ascii-field" class="hero__field" aria-hidden="true"></canvas>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1>Ship mobile apps fast.</h1>
+          <p class="lead">Flutter and web developer shipping Google Play apps and fast websites.</p>
+          <div class="hero__cta">
+            <a class="key key--primary" href="mailto:luckykushawah.dev@gmail.com?subject=Project%20inquiry">Email for a build</a>
+            <a class="key" href="https://github.com/luckykushawahdev-tech" target="_blank" rel="noopener noreferrer">Inspect GitHub</a>
+          </div>
+          <div class="cmd">
+            <span class="cmd__text">luckykushawah.dev@gmail.com</span>
+            <button class="cmd__copy" type="button" data-copy="luckykushawah.dev@gmail.com">Copy</button>
+          </div>
+        </div>
+
+        <aside class="index-panel cut" aria-label="Live shipped projects">
+          <div class="index-panel__head">
+            <span class="label">Shipped index</span>
+            <span class="label">Three live builds</span>
+          </div>
+          <ul class="project-list">
+            <li>
+              <a class="project-row" href="#cases" data-select-case="confessme">
+                <div class="project-row__main">
+                  <span class="project-row__title">ConfessMe</span>
+                  <span class="project-row__sub">Anonymous social app with Play Billing</span>
+                </div>
+                <span class="project-row__meta">Google Play</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-row" href="#cases" data-select-case="mstech">
+                <div class="project-row__main">
+                  <span class="project-row__title">MStech Institute</span>
+                  <span class="project-row__sub">Client EdTech app for courses and study notes</span>
+                </div>
+                <span class="project-row__meta">Google Play</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-row" href="#cases" data-select-case="financeguide">
+                <div class="project-row__main">
+                  <span class="project-row__title">FinanceGuide Tools</span>
+                  <span class="project-row__sub">Responsive Vite web tools with Technical SEO</span>
+                </div>
+                <span class="project-row__meta">Web live</span>
+              </a>
+            </li>
+          </ul>
+          <div class="index-panel__foot">
+            <span class="label">Indore, India</span>
+            <span class="label">Open for remote contracts</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="cases" class="cases section-pad">
+      <div class="container">
+        <div class="section-head split-head">
+          <h2>One codebase opened</h2>
+          <p class="lead">Switch projects to inspect the stack, data shape, and production work behind each release.</p>
+        </div>
+
+        <div class="switcher" data-switch>
+          <div class="tray" role="tablist" aria-label="Select project case study">
+            <button class="tray__tab" role="tab" type="button" aria-selected="true" aria-controls="panel-confessme" id="tab-confessme">ConfessMe</button>
+            <button class="tray__tab" role="tab" type="button" aria-selected="false" aria-controls="panel-mstech" id="tab-mstech" tabindex="-1">MStech Institute</button>
+            <button class="tray__tab" role="tab" type="button" aria-selected="false" aria-controls="panel-financeguide" id="tab-financeguide" tabindex="-1">FinanceGuide Tools</button>
+          </div>
+
+          <section class="graphite cut-dark" role="tabpanel" id="panel-confessme" aria-labelledby="tab-confessme">
+            <div class="graphite__bar">
+              <span class="mono graphite__file">lib/models/confession_post.dart</span>
+              <span class="label graphite__tag">Flutter and Firebase</span>
+            </div>
+            <div class="mapping">
+              <pre class="mapping__code"><code><span class="cmt">// Firestore document shape for real-time feed</span>
+<span class="tok">class</span> ConfessionPost {
+  <span class="tok">final</span> String id;
+  <span class="tok">final</span> String authorUid; <span class="cmt">// Firebase Auth anonymous UID</span>
+  <span class="tok">final</span> String body;
+  <span class="tok">final</span> int likeCount;
+  <span class="tok">final</span> int commentCount;
+  <span class="tok">final</span> bool isHighlighted; <span class="cmt">// Google Play Billing IAP</span>
+  <span class="tok">final</span> DateTime createdAt;
+
+  <span class="tok">const</span> ConfessionPost({
+    <span class="tok">required this</span>.id,
+    <span class="tok">required this</span>.authorUid,
+    <span class="tok">required this</span>.body,
+    <span class="tok">this</span>.likeCount = 0,
+    <span class="tok">this</span>.commentCount = 0,
+    <span class="tok">this</span>.isHighlighted = false,
+    <span class="tok">required this</span>.createdAt,
+  });
+}</code></pre>
+              <div class="mapping__detail">
+                <h3>ConfessMe</h3>
+                <p class="graphite__prose">Anonymous social confession app built solo and published live on Google Play Store.</p>
+                <dl class="graphite__specs">
+                  <div><dt>Auth</dt><dd>Privacy-preserving anonymous posting via Firebase Auth.</dd></div>
+                  <div><dt>Feed</dt><dd>Real-time confessions, likes, and comments backed by Cloud Firestore.</dd></div>
+                  <div><dt>Billing</dt><dd>Highlight and Boost purchases wired to Google Play Billing API.</dd></div>
+                  <div><dt>Release</dt><dd>Full AAB builds, Play Store listing, and ongoing version updates.</dd></div>
+                </dl>
+              </div>
+            </div>
+          </section>
+
+          <section class="graphite cut-dark" role="tabpanel" id="panel-mstech" aria-labelledby="tab-mstech" hidden>
+            <div class="graphite__bar">
+              <span class="mono graphite__file">lib/models/course_module.dart</span>
+              <span class="label graphite__tag">Client EdTech app</span>
+            </div>
+            <div class="mapping">
+              <pre class="mapping__code"><code><span class="cmt">// Coaching institute course catalog entry</span>
+<span class="tok">class</span> CourseModule {
+  <span class="tok">final</span> String courseId;
+  <span class="tok">final</span> String title;
+  <span class="tok">final</span> bool enrollmentOpen;
+  <span class="tok">final</span> List&lt;String&gt; studyMaterialUrls;
+  <span class="tok">final</span> DateTime updatedAt;
+
+  <span class="tok">const</span> CourseModule({
+    <span class="tok">required this</span>.courseId,
+    <span class="tok">required this</span>.title,
+    <span class="tok">this</span>.enrollmentOpen = true,
+    <span class="tok">this</span>.studyMaterialUrls = <span class="tok">const</span> [],
+    <span class="tok">required this</span>.updatedAt,
+  });
+}</code></pre>
+              <div class="mapping__detail">
+                <h3>MStech Institute</h3>
+                <p class="graphite__prose">Complete EdTech Android app delivered end-to-end for a real coaching institute client.</p>
+                <dl class="graphite__specs">
+                  <div><dt>Courses</dt><dd>Structured course listings and live student enrollment flow.</dd></div>
+                  <div><dt>Updates</dt><dd>Announcements and study material access powered by Firebase.</dd></div>
+                  <div><dt>Delivery</dt><dd>Owned requirements gathering through production Play Store launch.</dd></div>
+                  <div><dt>State</dt><dd>Maintainable Flutter architecture using Riverpod and Bloc patterns.</dd></div>
+                </dl>
+              </div>
+            </div>
+          </section>
+
+          <section class="graphite cut-dark" role="tabpanel" id="panel-financeguide" aria-labelledby="tab-financeguide" hidden>
+            <div class="graphite__bar">
+              <span class="mono graphite__file">vite.config.js</span>
+              <span class="label graphite__tag">Web platform</span>
+            </div>
+            <div class="mapping">
+              <pre class="mapping__code"><code><span class="cmt">// Lightweight production build for fast first paint</span>
+<span class="tok">import</span> { defineConfig } <span class="tok">from</span> 'vite';
+
+<span class="tok">export default</span> defineConfig({
+  build: {
+    target: 'es2020',
+    sourcemap: false,
+    cssMinify: true,
+    rollupOptions: {
+      output: { manualChunks: undefined },
+    },
+  },
+  server: { port: 5173 },
+});</code></pre>
+              <div class="mapping__detail">
+                <h3>FinanceGuide Tools</h3>
+                <p class="graphite__prose">Interactive, mobile-responsive web platform engineered for fast load speed and Technical SEO.</p>
+                <dl class="graphite__specs">
+                  <div><dt>Frontend</dt><dd>Semantic HTML5, modular CSS3, and modern JavaScript (ES6+).</dd></div>
+                  <div><dt>Build</dt><dd>Bundled with Vite for minimal payload and fast browser parsing.</dd></div>
+                  <div><dt>SEO</dt><dd>Clean heading structure, meta tags, and mobile-first layouts.</dd></div>
+                  <div><dt>Hosting</dt><dd>Deployed on fast global edge hosting with clean Git workflow.</dd></div>
+                </dl>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="capabilities section-pad">
+      <div class="container">
+        <div class="section-head split-head">
+          <h2>What I build and ship</h2>
+          <p class="lead">Production engineering across Android, Firebase, and web without unnecessary overhead.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="api-table">
+            <thead>
+              <tr>
+                <th scope="col">Surface</th>
+                <th scope="col">Primary stack</th>
+                <th scope="col">Delivered outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-highlight">
+                <td class="cell-name">Mobile apps</td>
+                <td class="mono">Flutter, Dart, Riverpod, Bloc</td>
+                <td>Cross-platform UI, state management, and responsive layouts ready for real users.</td>
+              </tr>
+              <tr>
+                <td class="cell-name">Firebase backend</td>
+                <td class="mono">Auth, Firestore, Storage, Functions</td>
+                <td>Real-time data sync, authentication, file storage, and hosting configured cleanly.</td>
+              </tr>
+              <tr>
+                <td class="cell-name">Play Store launch</td>
+                <td class="mono">Play Console, Billing API, AAB</td>
+                <td>End-to-end release builds, store listings, in-app purchases, and production updates.</td>
+              </tr>
+              <tr>
+                <td class="cell-name">Web platforms</td>
+                <td class="mono">HTML5, CSS3, JS (ES6+), Vite</td>
+                <td>Fast landing pages, responsive interfaces, REST API wiring, and Technical SEO.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="band section-pad-band">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="about-head">
+            <img class="avatar" src="./luckydev.png" width="80" height="80" alt="Lucky Kushwah">
+            <h2>Working remotely from Indore</h2>
+          </div>
+          <p>I collaborate directly with founders and small teams to ship working builds early, keep code clean in Git, and take products cleanly from local build to live store or domain.</p>
+          <p>Currently completing a Bachelor of Computer Applications (2nd year, 2025 to Present) while shipping production freelance apps and open-source Flutter templates.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Location</dt><dd>Indore, Madhya Pradesh, India</dd></div>
+          <div><dt>Availability</dt><dd>30+ hours per week, remote worldwide</dd></div>
+          <div><dt>Engagement</dt><dd>Fixed-price MVPs or ongoing contract sprints</dd></div>
+          <div><dt>Code handover</dt><dd>Clean Git repository, setup notes, launch support</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <h2>Have an app or website to ship?</h2>
+        <p class="lead">Send the brief, existing codebase, or timeline. Replies arrive directly from me.</p>
+        <div class="contact-bar">
+          <div class="cmd cmd--large">
+            <a class="cmd__text cmd__link" href="mailto:luckykushawah.dev@gmail.com">luckykushawah.dev@gmail.com</a>
+            <button class="cmd__copy" type="button" data-copy="luckykushawah.dev@gmail.com">Copy</button>
+          </div>
+          <a class="key" href="tel:+919111886468">+91 9111886468</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="colophon">Lucky Kushwah, Full-Stack Flutter and Web Developer based in Indore, India.</p>
+        <nav class="footer__links" aria-label="External profiles">
+          <a href="https://github.com/luckykushawahdev-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/luckykushawahdev-tech/flutter-firebase-mvp-starter" target="_blank" rel="noopener noreferrer">MVP starter</a>
+          <a href="https://www.upwork.com/freelancers/~0110fc80eff00a3b35" target="_blank" rel="noopener noreferrer">Upwork</a>
+          <a href="https://luckykushawah-dev.web.app" target="_blank" rel="noopener noreferrer">Live site</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
