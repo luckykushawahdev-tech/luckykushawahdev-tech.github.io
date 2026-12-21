@@ -58,9 +58,11 @@ document.querySelectorAll('[data-copy]').forEach((btn) => {
 const jumpItems = [
   { label: 'ConfessMe', meta: 'Google Play', action: () => { activateTab(document.getElementById('tab-confessme')); location.hash = '#cases'; } },
   { label: 'MStech Institute', meta: 'EdTech app', action: () => { activateTab(document.getElementById('tab-mstech')); location.hash = '#cases'; } },
-  { label: 'FinanceGuide Tools', meta: 'Web platform', action: () => { activateTab(document.getElementById('tab-financeguide')); location.hash = '#cases'; } },
+  { label: 'AuraTech 3D Store', meta: 'Live demo', action: () => { activateTab(document.getElementById('tab-auratech')); location.hash = '#cases'; } },
+  { label: 'FinanceGuide Tools', meta: 'Web build', action: () => { activateTab(document.getElementById('tab-financeguide')); location.hash = '#cases'; } },
+  { label: 'Fixed-price starting scopes', meta: 'Pricing', action: () => { location.hash = '#pricing'; } },
   { label: 'Flutter and Firebase stack', meta: 'Capabilities', action: () => { location.hash = '#capabilities'; } },
-  { label: 'Indore availability', meta: 'About', action: () => { location.hash = '#about'; } },
+  { label: 'Profile and education', meta: 'About', action: () => { location.hash = '#about'; } },
   { label: 'Email luckykushawah.dev@gmail.com', meta: 'Contact', action: () => { location.hash = '#contact'; } },
 ];
 

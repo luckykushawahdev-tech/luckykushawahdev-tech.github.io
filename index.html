@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lucky Kushwah, Full-Stack Flutter and Web Developer</title>
-  <meta name="description" content="Full-Stack Flutter and Web Developer shipping live Google Play apps on Firebase and fast, SEO-ready web platforms from Indore, India.">
+  <meta name="description" content="Full-Stack Flutter and Web Developer shipping live Google Play apps on Firebase, interactive 3D web stores, and fast SEO-ready websites from Indore, India.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -18,16 +18,17 @@
       <a class="nav__brand" href="#top" aria-label="Lucky Kushwah home">Lucky Kushwah</a>
 
       <div class="nav__search">
-        <label class="visually-hidden" for="jump-input">Jump to project or skill</label>
-        <input id="jump-input" class="nav__input" type="search" placeholder="Jump to project or skill" autocomplete="off" aria-expanded="false" aria-controls="jump-menu">
+        <label class="visually-hidden" for="jump-input">Jump to project or service</label>
+        <input id="jump-input" class="nav__input" type="search" placeholder="Jump to project, stack, or pricing" autocomplete="off" aria-expanded="false" aria-controls="jump-menu">
         <kbd class="nav__kbd" aria-hidden="true">Ctrl K</kbd>
         <div id="jump-menu" class="jump-menu" role="listbox" hidden></div>
       </div>
 
       <div class="nav__actions">
         <a class="nav__link" href="#cases">Work</a>
-        <a class="nav__link" href="#capabilities">Stack</a>
-        <a class="key key--nav" href="#contact">Email me</a>
+        <a class="nav__link" href="#pricing">Pricing</a>
+        <a class="nav__link" href="#about">Profile</a>
+        <a class="key key--nav" href="./Lucky_Kushwah_Resume_Freelance.pdf" download>Resume</a>
       </div>
     </div>
   </header>
@@ -37,11 +38,19 @@
       <canvas id="ascii-field" class="hero__field" aria-hidden="true"></canvas>
       <div class="container hero__inner">
         <div class="hero__copy">
+          <div class="hero__id">
+            <img class="hero__avatar" src="./luckydev.png" width="84" height="84" alt="Lucky Kushwah" fetchpriority="high">
+            <div class="hero__nameplate">
+              <span class="nameplate__name">Lucky Kushwah</span>
+              <span class="label">Indore, India</span>
+            </div>
+          </div>
           <h1>Ship mobile apps fast.</h1>
           <p class="lead">Flutter and web developer shipping Google Play apps and fast websites.</p>
           <div class="hero__cta">
             <a class="key key--primary" href="mailto:luckykushawah.dev@gmail.com?subject=Project%20inquiry">Email for a build</a>
-            <a class="key" href="https://github.com/luckykushawahdev-tech" target="_blank" rel="noopener noreferrer">Inspect GitHub</a>
+            <a class="key" href="https://wa.me/919111886468" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="key" href="./Lucky_Kushwah_Resume_Freelance.pdf" download>Download resume</a>
           </div>
           <div class="cmd">
             <span class="cmd__text">luckykushawah.dev@gmail.com</span>
@@ -52,7 +61,7 @@
         <aside class="index-panel cut" aria-label="Live shipped projects">
           <div class="index-panel__head">
             <span class="label">Shipped index</span>
-            <span class="label">Three live builds</span>
+            <span class="label">Four builds</span>
           </div>
           <ul class="project-list">
             <li>
@@ -61,7 +70,7 @@
                   <span class="project-row__title">ConfessMe</span>
                   <span class="project-row__sub">Anonymous social app with Play Billing</span>
                 </div>
-                <span class="project-row__meta">Google Play</span>
+                <span class="project-row__meta">Play Store</span>
               </a>
             </li>
             <li>
@@ -70,7 +79,16 @@
                   <span class="project-row__title">MStech Institute</span>
                   <span class="project-row__sub">Client EdTech app for courses and study notes</span>
                 </div>
-                <span class="project-row__meta">Google Play</span>
+                <span class="project-row__meta">Play Store</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-row" href="#cases" data-select-case="auratech">
+                <div class="project-row__main">
+                  <span class="project-row__title">AuraTech 3D Store</span>
+                  <span class="project-row__sub">Interactive 3D e-commerce demo in React</span>
+                </div>
+                <span class="project-row__meta">Live web</span>
               </a>
             </li>
             <li>
@@ -79,13 +97,13 @@
                   <span class="project-row__title">FinanceGuide Tools</span>
                   <span class="project-row__sub">Responsive Vite web tools with Technical SEO</span>
                 </div>
-                <span class="project-row__meta">Web live</span>
+                <span class="project-row__meta">Web build</span>
               </a>
             </li>
           </ul>
           <div class="index-panel__foot">
-            <span class="label">Indore, India</span>
-            <span class="label">Open for remote contracts</span>
+            <a class="inline-link" href="https://github.com/luckykushawahdev-tech" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+            <a class="inline-link" href="https://github.com/luckykushawahdev-tech/flutter-firebase-mvp-starter" target="_blank" rel="noopener noreferrer">MVP starter repo</a>
           </div>
         </aside>
       </div>
@@ -94,52 +112,48 @@
     <section id="cases" class="cases section-pad">
       <div class="container">
         <div class="section-head split-head">
-          <h2>One codebase opened</h2>
-          <p class="lead">Switch projects to inspect the stack, data shape, and production work behind each release.</p>
+          <h2>Open each live build</h2>
+          <p class="lead">Switch tabs to view real app banners, live store links, and production architecture.</p>
         </div>
 
         <div class="switcher" data-switch>
           <div class="tray" role="tablist" aria-label="Select project case study">
             <button class="tray__tab" role="tab" type="button" aria-selected="true" aria-controls="panel-confessme" id="tab-confessme">ConfessMe</button>
             <button class="tray__tab" role="tab" type="button" aria-selected="false" aria-controls="panel-mstech" id="tab-mstech" tabindex="-1">MStech Institute</button>
-            <button class="tray__tab" role="tab" type="button" aria-selected="false" aria-controls="panel-financeguide" id="tab-financeguide" tabindex="-1">FinanceGuide Tools</button>
+            <button class="tray__tab" role="tab" type="button" aria-selected="false" aria-controls="panel-auratech" id="tab-auratech" tabindex="-1">AuraTech 3D</button>
+            <button class="tray__tab" role="tab" type="button" aria-selected="false" aria-controls="panel-financeguide" id="tab-financeguide" tabindex="-1">FinanceGuide</button>
           </div>
 
           <section class="graphite cut-dark" role="tabpanel" id="panel-confessme" aria-labelledby="tab-confessme">
             <div class="graphite__bar">
               <span class="mono graphite__file">lib/models/confession_post.dart</span>
-              <span class="label graphite__tag">Flutter and Firebase</span>
+              <a class="graphite__action" href="https://play.google.com/store/apps/details?id=com.confess.app.confess_app" target="_blank" rel="noopener noreferrer">Open on Google Play</a>
             </div>
             <div class="mapping">
-              <pre class="mapping__code"><code><span class="cmt">// Firestore document shape for real-time feed</span>
+              <div class="mapping__media">
+                <figure class="case-banner">
+                  <img src="./confessme-banner.jpg" width="1024" height="585" alt="ConfessMe Android app Play Store banner" loading="lazy">
+                </figure>
+                <pre class="mapping__code"><code><span class="cmt">// Firestore document shape for real-time feed</span>
 <span class="tok">class</span> ConfessionPost {
   <span class="tok">final</span> String id;
-  <span class="tok">final</span> String authorUid; <span class="cmt">// Firebase Auth anonymous UID</span>
+  <span class="tok">final</span> String authorUid; <span class="cmt">// Firebase anonymous UID</span>
   <span class="tok">final</span> String body;
   <span class="tok">final</span> int likeCount;
-  <span class="tok">final</span> int commentCount;
-  <span class="tok">final</span> bool isHighlighted; <span class="cmt">// Google Play Billing IAP</span>
-  <span class="tok">final</span> DateTime createdAt;
-
-  <span class="tok">const</span> ConfessionPost({
-    <span class="tok">required this</span>.id,
-    <span class="tok">required this</span>.authorUid,
-    <span class="tok">required this</span>.body,
-    <span class="tok">this</span>.likeCount = 0,
-    <span class="tok">this</span>.commentCount = 0,
-    <span class="tok">this</span>.isHighlighted = false,
-    <span class="tok">required this</span>.createdAt,
-  });
+  <span class="tok">final</span> bool isHighlighted; <span class="cmt">// Play Billing IAP</span>
+  <span class="tok">const</span> ConfessionPost({<span class="tok">required this</span>.id, <span class="tok">required this</span>.authorUid, <span class="tok">required this</span>.body, <span class="tok">this</span>.likeCount = 0, <span class="tok">this</span>.isHighlighted = false});
 }</code></pre>
+              </div>
               <div class="mapping__detail">
                 <h3>ConfessMe</h3>
-                <p class="graphite__prose">Anonymous social confession app built solo and published live on Google Play Store.</p>
+                <p class="graphite__prose">Anonymous social app live on Google Play.</p>
                 <dl class="graphite__specs">
-                  <div><dt>Auth</dt><dd>Privacy-preserving anonymous posting via Firebase Auth.</dd></div>
-                  <div><dt>Feed</dt><dd>Real-time confessions, likes, and comments backed by Cloud Firestore.</dd></div>
-                  <div><dt>Billing</dt><dd>Highlight and Boost purchases wired to Google Play Billing API.</dd></div>
-                  <div><dt>Release</dt><dd>Full AAB builds, Play Store listing, and ongoing version updates.</dd></div>
+                  <div><dt>Auth</dt><dd>Anonymous sign-in via Firebase Auth.</dd></div>
+                  <div><dt>Feed</dt><dd>Real-time posts, likes, comments in Firestore.</dd></div>
+                  <div><dt>Billing</dt><dd>Highlight and Boost via Play Billing API.</dd></div>
+                  <div><dt>Release</dt><dd>AAB builds, listing, and version updates.</dd></div>
                 </dl>
+                <a class="key key--dark-link" href="https://play.google.com/store/apps/details?id=com.confess.app.confess_app" target="_blank" rel="noopener noreferrer">View on Google Play</a>
               </div>
             </div>
           </section>
@@ -147,34 +161,61 @@
           <section class="graphite cut-dark" role="tabpanel" id="panel-mstech" aria-labelledby="tab-mstech" hidden>
             <div class="graphite__bar">
               <span class="mono graphite__file">lib/models/course_module.dart</span>
-              <span class="label graphite__tag">Client EdTech app</span>
+              <a class="graphite__action" href="https://play.google.com/store/apps/details?id=com.mstechinstitute.learn&amp;hl=en_IN" target="_blank" rel="noopener noreferrer">Open on Google Play</a>
             </div>
             <div class="mapping">
-              <pre class="mapping__code"><code><span class="cmt">// Coaching institute course catalog entry</span>
+              <div class="mapping__media">
+                <figure class="case-banner">
+                  <img src="./mstech-banner.jpg" width="1024" height="585" alt="MStech Institute EdTech Android app banner" loading="lazy">
+                </figure>
+                <pre class="mapping__code"><code><span class="cmt">// Coaching institute course catalog entry</span>
 <span class="tok">class</span> CourseModule {
   <span class="tok">final</span> String courseId;
   <span class="tok">final</span> String title;
   <span class="tok">final</span> bool enrollmentOpen;
   <span class="tok">final</span> List&lt;String&gt; studyMaterialUrls;
-  <span class="tok">final</span> DateTime updatedAt;
-
-  <span class="tok">const</span> CourseModule({
-    <span class="tok">required this</span>.courseId,
-    <span class="tok">required this</span>.title,
-    <span class="tok">this</span>.enrollmentOpen = true,
-    <span class="tok">this</span>.studyMaterialUrls = <span class="tok">const</span> [],
-    <span class="tok">required this</span>.updatedAt,
-  });
+  <span class="tok">const</span> CourseModule({<span class="tok">required this</span>.courseId, <span class="tok">required this</span>.title, <span class="tok">this</span>.enrollmentOpen = true, <span class="tok">this</span>.studyMaterialUrls = <span class="tok">const</span> []});
 }</code></pre>
+              </div>
               <div class="mapping__detail">
                 <h3>MStech Institute</h3>
-                <p class="graphite__prose">Complete EdTech Android app delivered end-to-end for a real coaching institute client.</p>
+                <p class="graphite__prose">EdTech app built for a coaching institute.</p>
                 <dl class="graphite__specs">
-                  <div><dt>Courses</dt><dd>Structured course listings and live student enrollment flow.</dd></div>
-                  <div><dt>Updates</dt><dd>Announcements and study material access powered by Firebase.</dd></div>
-                  <div><dt>Delivery</dt><dd>Owned requirements gathering through production Play Store launch.</dd></div>
-                  <div><dt>State</dt><dd>Maintainable Flutter architecture using Riverpod and Bloc patterns.</dd></div>
+                  <div><dt>Courses</dt><dd>Course listings and student enrollment.</dd></div>
+                  <div><dt>Updates</dt><dd>Announcements and study notes on Firebase.</dd></div>
+                  <div><dt>Delivery</dt><dd>Requirements through Play Store launch.</dd></div>
+                  <div><dt>State</dt><dd>Flutter with Riverpod and Bloc.</dd></div>
                 </dl>
+                <a class="key key--dark-link" href="https://play.google.com/store/apps/details?id=com.mstechinstitute.learn&amp;hl=en_IN" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="graphite cut-dark" role="tabpanel" id="panel-auratech" aria-labelledby="tab-auratech" hidden>
+            <div class="graphite__bar">
+              <span class="mono graphite__file">src/scene/product_viewer.jsx</span>
+              <a class="graphite__action" href="https://auratech-demo-lucky.web.app" target="_blank" rel="noopener noreferrer">Open live demo</a>
+            </div>
+            <div class="mapping">
+              <pre class="mapping__code"><code><span class="cmt">// Interactive 3D storefront capabilities</span>
+<span class="tok">const</span> storefront = {
+  stack: ['React', 'Three.js', 'Firebase Hosting'],
+  features: [
+    'Interactive 3D product models',
+    'Cart state and add-to-cart workflow',
+    'Responsive dark storefront layout',
+  ],
+  demo: 'https://auratech-demo-lucky.web.app',
+};</code></pre>
+              <div class="mapping__detail">
+                <h3>AuraTech 3D Store</h3>
+                <p class="graphite__prose">React and Three.js store demo.</p>
+                <dl class="graphite__specs">
+                  <div><dt>3D UI</dt><dd>Interactive 3D product model viewer.</dd></div>
+                  <div><dt>Cart</dt><dd>Working add-to-cart flow.</dd></div>
+                  <div><dt>Host</dt><dd>Live on Firebase Hosting.</dd></div>
+                </dl>
+                <a class="key key--dark-link" href="https://auratech-demo-lucky.web.app" target="_blank" rel="noopener noreferrer">Launch live demo</a>
               </div>
             </div>
           </section>
@@ -182,7 +223,7 @@
           <section class="graphite cut-dark" role="tabpanel" id="panel-financeguide" aria-labelledby="tab-financeguide" hidden>
             <div class="graphite__bar">
               <span class="mono graphite__file">vite.config.js</span>
-              <span class="label graphite__tag">Web platform</span>
+              <a class="graphite__action" href="https://github.com/luckykushawahdev-tech" target="_blank" rel="noopener noreferrer">Inspect GitHub</a>
             </div>
             <div class="mapping">
               <pre class="mapping__code"><code><span class="cmt">// Lightweight production build for fast first paint</span>
@@ -193,9 +234,6 @@
     target: 'es2020',
     sourcemap: false,
     cssMinify: true,
-    rollupOptions: {
-      output: { manualChunks: undefined },
-    },
   },
   server: { port: 5173 },
 });</code></pre>
@@ -206,7 +244,6 @@
                   <div><dt>Frontend</dt><dd>Semantic HTML5, modular CSS3, and modern JavaScript (ES6+).</dd></div>
                   <div><dt>Build</dt><dd>Bundled with Vite for minimal payload and fast browser parsing.</dd></div>
                   <div><dt>SEO</dt><dd>Clean heading structure, meta tags, and mobile-first layouts.</dd></div>
-                  <div><dt>Hosting</dt><dd>Deployed on fast global edge hosting with clean Git workflow.</dd></div>
                 </dl>
               </div>
             </div>
@@ -215,10 +252,57 @@
       </div>
     </section>
 
+    <section id="pricing" class="pricing section-pad">
+      <div class="container">
+        <div class="section-head split-head">
+          <h2>Fixed-price starting scopes</h2>
+          <p class="lead">Transparent milestone pricing confirmed after reviewing your brief or existing codebase.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="tier cut">
+            <h3 class="tier__name">Web platform</h3>
+            <p class="tier__price num">From $350</p>
+            <p class="tier__desc">Responsive site or toolset in HTML5, CSS3, JS, and Vite.</p>
+            <ul class="tier__list">
+              <li>Mobile-first layouts</li>
+              <li>Technical SEO</li>
+              <li>Live deployment</li>
+            </ul>
+            <a class="key tier__btn" href="mailto:luckykushawah.dev@gmail.com?subject=Web%20platform%20inquiry">Start web project</a>
+          </article>
+
+          <article class="tier cut">
+            <h3 class="tier__name">Firebase and APIs</h3>
+            <p class="tier__price num">From $400</p>
+            <p class="tier__desc">Auth, Firestore rules, REST APIs, or Play Console fixes.</p>
+            <ul class="tier__list">
+              <li>Auth and Firestore</li>
+              <li>Security rules</li>
+              <li>Git handover</li>
+            </ul>
+            <a class="key tier__btn" href="mailto:luckykushawah.dev@gmail.com?subject=Firebase%20setup%20inquiry">Book backend setup</a>
+          </article>
+
+          <article class="tier cut">
+            <h3 class="tier__name">Flutter MVP</h3>
+            <p class="tier__price num">From $1,500</p>
+            <p class="tier__desc">Android app from UI screens to live Google Play launch.</p>
+            <ul class="tier__list">
+              <li>Riverpod or Bloc</li>
+              <li>Play Billing IAP</li>
+              <li>Play Console launch</li>
+            </ul>
+            <a class="key key--primary tier__btn" href="mailto:luckykushawah.dev@gmail.com?subject=Flutter%20MVP%20inquiry">Discuss your MVP</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="capabilities" class="capabilities section-pad">
       <div class="container">
         <div class="section-head split-head">
-          <h2>What I build and ship</h2>
+          <h2>Technical stack and delivery</h2>
           <p class="lead">Production engineering across Android, Firebase, and web without unnecessary overhead.</p>
         </div>
 
@@ -249,8 +333,8 @@
               </tr>
               <tr>
                 <td class="cell-name">Web platforms</td>
-                <td class="mono">HTML5, CSS3, JS (ES6+), Vite</td>
-                <td>Fast landing pages, responsive interfaces, REST API wiring, and Technical SEO.</td>
+                <td class="mono">HTML5, CSS3, JS (ES6+), Vite, React</td>
+                <td>Fast landing pages, 3D demos, REST API wiring, and Technical SEO.</td>
               </tr>
             </tbody>
           </table>
@@ -261,17 +345,19 @@
     <section id="about" class="band section-pad-band">
       <div class="container about-grid">
         <div class="about-copy">
-          <div class="about-head">
-            <img class="avatar" src="./luckydev.png" width="80" height="80" alt="Lucky Kushwah">
-            <h2>Working remotely from Indore</h2>
-          </div>
-          <p>I collaborate directly with founders and small teams to ship working builds early, keep code clean in Git, and take products cleanly from local build to live store or domain.</p>
-          <p>Currently completing a Bachelor of Computer Applications (2nd year, 2025 to Present) while shipping production freelance apps and open-source Flutter templates.</p>
+          <h2>Profile and education</h2>
+          <p>I work directly with founders and small teams to ship working builds early, keep code clean in Git, and take products cleanly from local build to live store or domain.</p>
+          <dl class="facts">
+            <div><dt>Degree</dt><dd>Bachelor of Computer Applications (BCA), 2nd year ongoing (2025 to Present)</dd></div>
+            <div><dt>Higher secondary</dt><dd>12th Standard, MP Board (2023), 66%</dd></div>
+            <div><dt>Secondary</dt><dd>10th Standard, MP Board (2021), 66%</dd></div>
+          </dl>
         </div>
         <dl class="facts">
           <div><dt>Location</dt><dd>Indore, Madhya Pradesh, India</dd></div>
           <div><dt>Availability</dt><dd>30+ hours per week, remote worldwide</dd></div>
-          <div><dt>Engagement</dt><dd>Fixed-price MVPs or ongoing contract sprints</dd></div>
+          <div><dt>Freelance</dt><dd>Full-Stack Flutter and Web Developer (2024 to Present)</dd></div>
+          <div><dt>Tools</dt><dd>Android Studio, VS Code, Git, GitHub, Google Play Console</dd></div>
           <div><dt>Code handover</dt><dd>Clean Git repository, setup notes, launch support</dd></div>
         </dl>
       </div>
@@ -288,17 +374,20 @@
             <a class="cmd__text cmd__link" href="mailto:luckykushawah.dev@gmail.com">luckykushawah.dev@gmail.com</a>
             <button class="cmd__copy" type="button" data-copy="luckykushawah.dev@gmail.com">Copy</button>
           </div>
+          <a class="key" href="https://wa.me/919111886468" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a class="key" href="tel:+919111886468">+91 9111886468</a>
+          <a class="key" href="./Lucky_Kushwah_Resume_Freelance.pdf" download>Download resume</a>
         </div>
       </div>
 
       <div class="footer__bottom">
         <p class="colophon">Lucky Kushwah, Full-Stack Flutter and Web Developer based in Indore, India.</p>
         <nav class="footer__links" aria-label="External profiles">
+          <a href="https://www.linkedin.com/in/luckykushawahdev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://github.com/luckykushawahdev-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://github.com/luckykushawahdev-tech/flutter-firebase-mvp-starter" target="_blank" rel="noopener noreferrer">MVP starter</a>
           <a href="https://www.upwork.com/freelancers/~0110fc80eff00a3b35" target="_blank" rel="noopener noreferrer">Upwork</a>
-          <a href="https://luckykushawah-dev.web.app" target="_blank" rel="noopener noreferrer">Live site</a>
+          <a href="https://luckykushawah-dev.web.app" target="_blank" rel="noopener noreferrer">Firebase site</a>
         </nav>
       </div>
     </div>
